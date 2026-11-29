@@ -100,5 +100,5 @@ Derivado de [Free My TV](https://github.com/simbasjungles/free-my-tv), sob licen
 
 ## Projetos relacionados
 
-- [FreeMyTV LDZ](https://github.com/ludezam/FreeMyTV-LDZ) — home personalizada para Google TV e Android TV.
+- [TV LDZ](https://github.com/ludezam/TV-LDZ) — home personalizada para Google TV e Android TV.
 - [Controle LDZ](https://github.com/ludezam/Controle-LDZ) — controle remoto local por Wi-Fi para Android TV e projetores Android.
