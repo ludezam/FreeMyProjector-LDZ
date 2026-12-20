@@ -4,9 +4,9 @@ Tela inicial leve para projetores Android, com navegação pelo controle remoto,
 
 Testado em HY300 Magic Cube com firmware TXCZ e Android 12. Outros firmwares precisam de validação.
 
-**Versão 1.2.0:** [baixar APK](https://github.com/ludezam/FreeMyProjector-LDZ/releases/download/v1.2.0/FreeMyProjector-LDZ-1.2.0.apk) · [Releases](https://github.com/ludezam/FreeMyProjector-LDZ/releases)
+**Versão 1.3.6:** [baixar APK](https://github.com/ludezam/FreeMyProjector-LDZ/releases/download/v1.3.6/FreeMyProjector-LDZ-1.3.6.apk) · [Releases](https://github.com/ludezam/FreeMyProjector-LDZ/releases)
 
-Novidades: consulta e download de atualizações pelo GitHub, configuração automática na primeira abertura e navegação dos ajustes preservando a seleção ao voltar.
+Novidades da 1.3.6: o atalho Bluetooth na tela inicial abre a busca nativa de acessórios do Android TV.
 
 Favoritos editáveis, grade de aplicativos, ajustes próprios, preservação da home original e panorama instantâneo de memória. A otimização só desativa candidatos validados para o firmware; no HY300 testado, nenhum app foi desativado.
 
@@ -66,10 +66,10 @@ Aceite a autorização no projetor, se solicitada. Continue quando o aparelho ap
 
 ### 4. Instalar e abrir
 
-Baixe o APK 1.2.0 em **Releases** e ajuste o caminho no comando:
+Baixe o APK 1.3.6 em **Releases** e ajuste o caminho no comando:
 
 ```powershell
-.\adb.exe -s $alvo install -r '.\FreeMyProjector-LDZ-1.2.0.apk'
+.\adb.exe -s $alvo install -r '.\FreeMyProjector-LDZ-1.3.6.apk'
 .\adb.exe -s $alvo shell am start -n br.com.ldz.freemyprojector/.ProjectorHomeActivity
 ```
 
@@ -92,7 +92,7 @@ A consulta acontece somente quando solicitada. Também é possível atualizar ma
 
 A consulta foi testada no HY300. A instalação pelo menu de uma release futura mais recente ainda não foi exercitada.
 
-Pacote: `br.com.ldz.freemyprojector` · versão: `1.2.0` · versionCode: `8` · Android mínimo do APK: `8.0`; preparação automática com cópia pública: `10` ou superior.
+Pacote: `br.com.ldz.freemyprojector` · versão: `1.3.6` · versionCode: `15` · Android mínimo do APK: `8.0`; preparação automática com cópia pública: `10` ou superior.
 
 ## Créditos
 
